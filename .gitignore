@@ -1,0 +1,59 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# Unity generated files
+sysinfo.txt
+*.stackdump
+
+# Visual Studio / Rider / MonoDevelop
+.vs/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unityproj
+*.tmp
+*.opendb
+*.VC.db
+
+# OS generated files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+[Tt]humbs.db
+[Dd]esktop.ini
+
+# Unity Collaborate / Plastic SCM local state
+.plastic/
+
+# Local archives and backups
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Large resource payload stored outside Git
+/Assets/Sprite/
+/Assets/Sprite.meta
+/Assets/StreamingAssets/
+/Assets/StreamingAssets.meta
+/Assets/Wwise/Deployment/Plugins/
+/Assets/Wwise/Deployment/Plugins.meta
+/Assets/Wwise/Documentation/
+/Assets/Wwise/Documentation.meta

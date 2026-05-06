@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ebfe27fed0a9ac47993fcba37824a63, type: 3}
+  m_Name: CloudData
+  m_EditorClassIdentifier: 
+  moveSpeed: 1
+  slowSpeed: 4
+  findDiatance: 10
+  CantPassLayer:
+    serializedVersion: 2
+    m_Bits: 4352
+  MovableLayer:
+    serializedVersion: 2
+    m_Bits: 4608
+  BoxingTag:
+  - Object
+  - Movable
+  - CloudMovable
+  - Player
+  chargeSpeed: 10
+  RainPrefab: {fileID: 5565230261924046183, guid: b4c17d51c21461f46a4060d9b4566981,
+    type: 3}
+  RainFrequency: 0.05
+  RainUseGauge: 5
+  LightPrefab: {fileID: 5845302177524088910, guid: 03f2ca268ad44164ba3ac7be1431d398,
+    type: 3}
+  LightUseGauge: 30
+  BoxUseGauge: 5

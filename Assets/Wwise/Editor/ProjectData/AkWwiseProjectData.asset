@@ -1,0 +1,1566 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c8457dd11bbad5543b6cbeb3bbca4dd2, type: 3}
+  m_Name: AkWwiseProjectData
+  m_EditorClassIdentifier: 
+  AcousticTextureWwu:
+  - PhysicalPath: Virtual Acoustics\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 0307d7a7bcfafb48a63b5d3beb01548f
+    GuidInternal: 
+    m_lastTime: -8586311462679483035
+    List: []
+  AuxBusWwu:
+  - PhysicalPath: Master-Mixer Hierarchy\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: b23c6f956a919748af5c855296741689
+    GuidInternal: 
+    m_lastTime: -8586298683821847754
+    List: []
+  BankWwu:
+  - PhysicalPath: SoundBanks\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: d500b07e522c264cb0aaf782ad3c0b22
+    GuidInternal: 
+    m_lastTime: -8586298683793281755
+    List:
+    - name: AMB_SoundBank
+      guid: f87a1189740b644d88f4f8b73b6ed3b4
+      id: 1692426037
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: AMB_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\AMB_SoundBank
+    - name: Cloud_SoundBank
+      guid: 496f63854eeac248b561c451645a69f0
+      id: 4099676730
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Cloud_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\Cloud_SoundBank
+    - name: Creature_SoundBank
+      guid: d0ec768a4ba4594299dd2fd7829f0ed2
+      id: 3094034700
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Creature_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\Creature_SoundBank
+    - name: Gimmick_SoundBank
+      guid: 0a4057dadbc14a46acee6d14a74f3697
+      id: 1388564368
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Gimmick_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\Gimmick_SoundBank
+    - name: Jump_SoundBank
+      guid: e9b0e8081d4fa44e9e114d6465bf43ce
+      id: 2069054243
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Jump_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\Character\Jump_SoundBank
+    - name: Other_SoundBank
+      guid: 4cd6a5f29eee144eb5b83ab75f1a4247
+      id: 4038924147
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Other_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\Character\Other_SoundBank
+    - name: Stage_Music
+      guid: cb5be96a164f184ab3468a24c134fac5
+      id: 2868363229
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Stage_Music
+        ObjectType: 7
+      Path: Default Work Unit\Stage_Music
+    - name: Step_SoundBank
+      guid: a51376f7cdee4141be2a007fea83ca2d
+      id: 555449325
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Step_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\Character\Step_SoundBank
+    - name: Tutorial
+      guid: b3c8ed86ead30f45bc5503ffd4321931
+      id: 3762955427
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Tutorial
+        ObjectType: 7
+      Path: Default Work Unit\Tutorial
+    - name: UI_SoundBank
+      guid: d050447eb51ec34eaabb93acd9532271
+      id: 2454045173
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: UI_SoundBank
+        ObjectType: 7
+      Path: Default Work Unit\UI_SoundBank
+  EventWwu:
+  - PhysicalPath: Events\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 37dfaf85017e684b998f1d861d05e1aa
+    GuidInternal: 
+    m_lastTime: -8586298683860446312
+    List:
+    - name: Bee_Move_Event
+      guid: ede67a8691d1ee46af517dada1a68632
+      id: 2805058472
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Creature_Event
+        ObjectType: 4
+      - ElementName: Bee_Move_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Creature_Event\Bee_Move_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Bridge_Down
+      guid: 0c03d26c05ac0f429a32e8c9026dc2f8
+      id: 3883252549
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: EventSound
+        ObjectType: 4
+      - ElementName: Bridge_Down
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\EventSound\Bridge_Down
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: ButtonDoor
+      guid: aece88dcc4ff114b8365c1478314401c
+      id: 207201277
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: Button
+        ObjectType: 4
+      - ElementName: ButtonDoor
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\Button\ButtonDoor
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: ButtonDown
+      guid: abcab0b63cff2343b8e7149b969a9667
+      id: 72980121
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: Button
+        ObjectType: 4
+      - ElementName: ButtonDown
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\Button\ButtonDown
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cannon
+      guid: bb3e4aab211dfc468e4e883a01a7e390
+      id: 2393348022
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: Cannon
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\Cannon
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cart_Move
+      guid: 0e951d634cd76f42bdca1f0bd8a0c5b7
+      id: 1713481317
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: Cart_Move
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\Cart_Move
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cloud_Call
+      guid: df71881d07068c4c8fb7d4cc569cd3a4
+      id: 1415839599
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Cloud
+        ObjectType: 4
+      - ElementName: Cloud_Call
+        ObjectType: 3
+      Path: Default Work Unit\Character\Cloud\Cloud_Call
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cloud_Move
+      guid: fa3adccc2818c54d93424aa068746840
+      id: 3236142344
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Cloud
+        ObjectType: 4
+      - ElementName: Cloud_Move
+        ObjectType: 3
+      Path: Default Work Unit\Character\Cloud\Cloud_Move
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cloud_Pong
+      guid: bd81ebb0eb7f4645b77ced7e51a48b03
+      id: 4156625409
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Cloud
+        ObjectType: 4
+      - ElementName: Cloud_Pong
+        ObjectType: 3
+      Path: Default Work Unit\Character\Cloud\Cloud_Pong
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cloud_Rain
+      guid: e2702544beb7f944bc025e1884b2c615
+      id: 3959348085
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Cloud
+        ObjectType: 4
+      - ElementName: Cloud_Rain
+        ObjectType: 3
+      Path: Default Work Unit\Character\Cloud\Cloud_Rain
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cloud_Thunder
+      guid: daf7ac684caeef4bb2d9e26a25ad36c3
+      id: 2574498647
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Cloud
+        ObjectType: 4
+      - ElementName: Cloud_Thunder
+        ObjectType: 3
+      Path: Default Work Unit\Character\Cloud\Cloud_Thunder
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Cloud_Transform
+      guid: 4a32c118ca1f7846947bf3ed06888902
+      id: 505227525
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Cloud
+        ObjectType: 4
+      - ElementName: Cloud_Transform
+        ObjectType: 3
+      Path: Default Work Unit\Character\Cloud\Cloud_Transform
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Damaged_Event
+      guid: 895ae9648c7aff42a9189e4718e2e135
+      id: 1955687835
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Damaged_Event
+        ObjectType: 3
+      Path: Default Work Unit\Character\Damaged_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Dog_Talk
+      guid: acfa27ff1a37854fbe5d8093eece6637
+      id: 2779997954
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: NPC
+        ObjectType: 4
+      - ElementName: Dog_Talk
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\NPC\Dog_Talk
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: DoorOpen
+      guid: ef7bd8e75d475940b5366570aa309119
+      id: 1404805401
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: EventSound
+        ObjectType: 4
+      - ElementName: DoorOpen
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\EventSound\DoorOpen
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Dream_IN
+      guid: 222d38610bbeb34c88899e0558964402
+      id: 4277801896
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Tutorial
+        ObjectType: 4
+      - ElementName: Dream_IN
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Tutorial\Dream_IN
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Dream_Out
+      guid: 04746dcdff677543afd85957fd349ea4
+      id: 582062767
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Tutorial
+        ObjectType: 4
+      - ElementName: Dream_Out
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Tutorial\Dream_Out
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: FailTreeGrow
+      guid: fb438354f8de0f43985ac9345e4e48d1
+      id: 1353919916
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: TreeGrow
+        ObjectType: 4
+      - ElementName: FailTreeGrow
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\TreeGrow\FailTreeGrow
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Ghost_Dead_Event
+      guid: 32c65d00bb8e1b47b21984c3f66dcce5
+      id: 844142378
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Creature_Event
+        ObjectType: 4
+      - ElementName: Ghost_Dead_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Creature_Event\Ghost_Dead_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Heal_Event
+      guid: 5f4d9fedbc9c4348b15151c295b21d88
+      id: 1994848198
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Heal_Event
+        ObjectType: 3
+      Path: Default Work Unit\Character\Heal_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Item_Pop
+      guid: 9b48d4bcb512944487a1401755ba9c2e
+      id: 838813744
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: Item_Pop
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\Item_Pop
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: ItemFirstGet
+      guid: c703b74bebb0d84bb40b6ad894093a73
+      id: 290748630
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Other
+        ObjectType: 4
+      - ElementName: ItemFirstGet
+        ObjectType: 3
+      Path: Default Work Unit\Character\Other\ItemFirstGet
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Judy_Shock
+      guid: fb1f8857973a3c47933c9c8e18b63dbc
+      id: 1470507492
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Tutorial
+        ObjectType: 4
+      - ElementName: Judy_Shock
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Tutorial\Judy_Shock
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Judy_Sleep
+      guid: c6559aaa0b00db42a9528c7143704961
+      id: 2901490507
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Tutorial
+        ObjectType: 4
+      - ElementName: Judy_Sleep
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Tutorial\Judy_Sleep
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Jump_Event
+      guid: 762ad7fb08e11e4bad7206d134a59cec
+      id: 623275868
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Jump_Event
+        ObjectType: 3
+      Path: Default Work Unit\Character\Jump_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: JumpingPlatform
+      guid: e9a772f023a89642b9de9da695a3686c
+      id: 1730994894
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: JumpingPlatform
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\JumpingPlatform
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: KW_Attack
+      guid: 64d09515cb6c224a9e3337ccc671890f
+      id: 3609137570
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: KangWhale
+        ObjectType: 4
+      - ElementName: KW_Attack
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\KangWhale\KW_Attack
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: KW_Boat_Wheel
+      guid: ac75034788653041ba23929bb13407b5
+      id: 1621632244
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: KangWhale
+        ObjectType: 4
+      - ElementName: KW_Boat_Wheel
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\KangWhale\KW_Boat_Wheel
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: KW_Hit
+      guid: 68b918d5da2d154bb7c70b758160a63f
+      id: 4098321065
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: KangWhale
+        ObjectType: 4
+      - ElementName: KW_Hit
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\KangWhale\KW_Hit
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: KW_ObjWaterDrop
+      guid: f88b16b613a002488229e55ca1d166cd
+      id: 4017916169
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: KangWhale
+        ObjectType: 4
+      - ElementName: KW_ObjWaterDrop
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\KangWhale\KW_ObjWaterDrop
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: KW_Run
+      guid: cb117a0dab832942afebdb900cfa44fe
+      id: 75341417
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: KangWhale
+        ObjectType: 4
+      - ElementName: KW_Run
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\KangWhale\KW_Run
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: KW_Thunder
+      guid: 5eb892851d0d1e4aa87c059da683ff93
+      id: 820013568
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: KangWhale
+        ObjectType: 4
+      - ElementName: KW_Thunder
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\KangWhale\KW_Thunder
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Lift_Play
+      guid: 34a74e22d2645b4ba2a1f2d608fa9436
+      id: 1230170823
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: LiftLine
+        ObjectType: 4
+      - ElementName: Lift_Play
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\LiftLine\Lift_Play
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Man_Talk
+      guid: b6bdcbb20883234d86dc85b72f153092
+      id: 4062776588
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: NPC
+        ObjectType: 4
+      - ElementName: Man_Talk
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\NPC\Man_Talk
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Mole_Move_Event
+      guid: e67fa5d170c3d84e843a9d0ed6eb79a9
+      id: 3948013169
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Creature_Event
+        ObjectType: 4
+      - ElementName: Mole_Move_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Creature_Event\Mole_Move_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Mouse_Click_Event
+      guid: b461090c9f6df547a25eb2e6e26616aa
+      id: 2155614322
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: UI_Event
+        ObjectType: 4
+      - ElementName: Mouse_Click_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\UI_Event\Mouse_Click_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Normal_Button_Click_Event
+      guid: 8a66cc2387db35408b8501cbda257e83
+      id: 3311349967
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: UI_Event
+        ObjectType: 4
+      - ElementName: Normal_Button_Click_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\UI_Event\Normal_Button_Click_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Platypus_Hit_Event
+      guid: de5ddfb90dd21543a2cf031c13a883e4
+      id: 3003689214
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Creature_Event
+        ObjectType: 4
+      - ElementName: Platypus_Hit_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Creature_Event\Platypus_Hit_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Platypus_ThuderHit_Event
+      guid: 882b130b432f2f4fb7beadae44996683
+      id: 2690636856
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Creature_Event
+        ObjectType: 4
+      - ElementName: Platypus_ThuderHit_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Creature_Event\Platypus_ThuderHit_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Push_Event
+      guid: 326d1c23352ec44a8f79111193650b4a
+      id: 1237670540
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Push_Event
+        ObjectType: 3
+      Path: Default Work Unit\Character\Push_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Radish_Break
+      guid: 91ecdcfc47d6eb458458d54a77e4f6cc
+      id: 881829350
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: RadishFarm
+        ObjectType: 4
+      - ElementName: Radish_Break
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\RadishFarm\Radish_Break
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Radish_Goal
+      guid: 8403cd781c2ad44c9dd65bdafe0b29fb
+      id: 3701120384
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: RadishFarm
+        ObjectType: 4
+      - ElementName: Radish_Goal
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\RadishFarm\Radish_Goal
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: RealTreeGrow
+      guid: b6d72fa2fc9a8a45a5e27315b7925b9b
+      id: 2832553500
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: TreeGrow
+        ObjectType: 4
+      - ElementName: RealTreeGrow
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\TreeGrow\RealTreeGrow
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Respawn_Event
+      guid: 4d38124ff260904f81693f8db48b160b
+      id: 3434676398
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Respawn_Event
+        ObjectType: 3
+      Path: Default Work Unit\Character\Respawn_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: RockBroke
+      guid: cd71e632b2527a4e9ce3131b68173f40
+      id: 1043450833
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: RockBroke
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\RockBroke
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Sheep_Talk
+      guid: c8cd814787a2104f9773b4fdca5ad10e
+      id: 3383955923
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: NPC
+        ObjectType: 4
+      - ElementName: Sheep_Talk
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\NPC\Sheep_Talk
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Special_Button_Click_Event
+      guid: 384f55fffe430944b98b1348f4046a3b
+      id: 1707012169
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: UI_Event
+        ObjectType: 4
+      - ElementName: Special_Button_Click_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\UI_Event\Special_Button_Click_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Spider_Move_Event
+      guid: 7e048fce12db3e4895b5e5ce5a490ada
+      id: 658994547
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Creature_Event
+        ObjectType: 4
+      - ElementName: Spider_Move_Event
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Creature_Event\Spider_Move_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Stage_Clear
+      guid: 11b507fc68ad1641822568f2cd6c3878
+      id: 2675617931
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: UI_Event
+        ObjectType: 4
+      - ElementName: Stage_Clear
+        ObjectType: 3
+      Path: Default Work Unit\SFX\UI_Event\Stage_Clear
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: StageMusic
+      guid: e143bcc92c023142afed763681399378
+      id: 3403470194
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music
+        ObjectType: 4
+      - ElementName: StageMusic
+        ObjectType: 3
+      Path: Default Work Unit\Music\StageMusic
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: StandUpEnemy
+      guid: 4a4d6772ee75b64e868c26171597bbab
+      id: 62427360
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: StandUpEnemy
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\StandUpEnemy
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Step_Event
+      guid: a666536953a10846b5c9e76c1c16149a
+      id: 1963527414
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Character
+        ObjectType: 4
+      - ElementName: Step_Event
+        ObjectType: 3
+      Path: Default Work Unit\Character\Step_Event
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: TextWording_OutPut
+      guid: 0dfd303928913847a3dfaf2dd1cf3176
+      id: 303992756
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: UI_Event
+        ObjectType: 4
+      - ElementName: TextWording_OutPut
+        ObjectType: 3
+      Path: Default Work Unit\SFX\UI_Event\TextWording_OutPut
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Tumeric_Eat_Sound
+      guid: 8ca156adfb6b444c87e69dcc0503c7cb
+      id: 542322895
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: EventSound
+        ObjectType: 4
+      - ElementName: Tumeric_Eat_Sound
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\EventSound\Tumeric_Eat_Sound
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Tutorial_Button_Click
+      guid: 24037dc0afb46349a4031fc908e44079
+      id: 3226174235
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: UI_Event
+        ObjectType: 4
+      - ElementName: Tutorial_Button_Click
+        ObjectType: 3
+      Path: Default Work Unit\SFX\UI_Event\Tutorial_Button_Click
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Tutorial_Dream
+      guid: 2a2cd23905b1234489c33120e7ab2403
+      id: 950825479
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music
+        ObjectType: 4
+      - ElementName: Tutorial_Dream
+        ObjectType: 3
+      Path: Default Work Unit\Music\Tutorial_Dream
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Tutorial_Home
+      guid: 67ae3fa00b1aea44bde57f3b2983434f
+      id: 2314873855
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Music
+        ObjectType: 4
+      - ElementName: Tutorial_Home
+        ObjectType: 3
+      Path: Default Work Unit\Music\Tutorial_Home
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: WaterFall
+      guid: 5c179d8259a34044b533bca99d9fdd93
+      id: 2074477625
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: WaterFall
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\WaterFall
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: WaterWheel
+      guid: 494827616932fd4889d0384ae6baac21
+      id: 3389521279
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: WaterWheel
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\WaterWheel
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Wave
+      guid: b15213629bb39e4789949a4686c73da4
+      id: 1941003890
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Gimik
+        ObjectType: 4
+      - ElementName: Wave
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Gimik\Wave
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+    - name: Window_Broken
+      guid: c79e4b8ada721b40a9c3b9580e0e60fd
+      id: 56710487
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Ambient_Event
+        ObjectType: 4
+      - ElementName: Tutorial
+        ObjectType: 4
+      - ElementName: Window_Broken
+        ObjectType: 3
+      Path: Default Work Unit\SFX\Ambient_Event\Tutorial\Window_Broken
+      maxAttenuation: 0
+      maxDuration: -1
+      minDuration: -1
+  RtpcWwu:
+  - PhysicalPath: Game Parameters\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 7763f5685d0f454ead47c6a1483de950
+    GuidInternal: 
+    m_lastTime: -8586298678072355180
+    List:
+    - name: Master_Volume_Background
+      guid: 45a9ba3aff7b94448d703a5c57b4b75d
+      id: 919098823
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Master_Volume_Background
+        ObjectType: 13
+      Path: Default Work Unit\Master_Volume_Background
+    - name: Master_Volume_SFX
+      guid: 988d765458f0604089efbd42c5050af1
+      id: 2786077116
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Master_Volume_SFX
+        ObjectType: 13
+      Path: Default Work Unit\Master_Volume_SFX
+    - name: UITextFilter
+      guid: a4cb9bc568d6b14f828285a79a6bc249
+      id: 1574672408
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: UITextFilter
+        ObjectType: 13
+      Path: Default Work Unit\UITextFilter
+    - name: Volume
+      guid: 5f068dc21ca6994c8ac37e82a7f0e287
+      id: 2415836739
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: SFX
+        ObjectType: 4
+      - ElementName: Volume
+        ObjectType: 13
+      Path: Default Work Unit\SFX\Volume
+  StateWwu:
+  - PhysicalPath: States\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: ad99544fc3ea4b4a8eab04270e2ad1eb
+    GuidInternal: 
+    m_lastTime: -8586311462682413783
+    List:
+    - name: Stage03_Music
+      guid: 4d6c8fdb6e310944af082661f7440405
+      id: 3747452946
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Stage03_Music
+        ObjectType: 9
+      Path: Default Work Unit\Stage03_Music
+      values:
+      - name: Intro_State
+        guid: d9fecf09bd30c145a906589c2dde611a
+        id: 4177468155
+        PathAndIcons:
+        - ElementName: Intro_State
+          ObjectType: 8
+      - name: Loop_State
+        guid: 93c117043896a24dabcab5638b8ffd41
+        id: 4256641233
+        PathAndIcons:
+        - ElementName: Loop_State
+          ObjectType: 8
+      - name: None
+        guid: f155af97f9aecd41a40bf670025b2c1a
+        id: 748895195
+        PathAndIcons:
+        - ElementName: None
+          ObjectType: 8
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Step_Material
+      guid: 33a9629c3c36774396d2a60e7f5077f1
+      id: 2520580457
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Step_Material
+        ObjectType: 9
+      Path: Default Work Unit\Step_Material
+      values:
+      - name: Dirt
+        guid: 51cfb46424411440a3b9fa266554436a
+        id: 2195636714
+        PathAndIcons:
+        - ElementName: Dirt
+          ObjectType: 8
+      - name: Grass
+        guid: 4f46e45e28e45247ba1ba4aa54dadd71
+        id: 4248645337
+        PathAndIcons:
+        - ElementName: Grass
+          ObjectType: 8
+      - name: None
+        guid: dd6b804aac0dec4aa14c0df917f3cd30
+        id: 748895195
+        PathAndIcons:
+        - ElementName: None
+          ObjectType: 8
+      - name: Rock
+        guid: 8c19d842589dec428d17ac71d4e230f2
+        id: 2144363834
+        PathAndIcons:
+        - ElementName: Rock
+          ObjectType: 8
+      - name: Wood
+        guid: f8010f3043d08449bd55c89a2c8dbb63
+        id: 2058049674
+        PathAndIcons:
+        - ElementName: Wood
+          ObjectType: 8
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+  SwitchWwu:
+  - PhysicalPath: Switches\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 257863b45179d7498a00fc78aa1dc54c
+    GuidInternal: 
+    m_lastTime: -8586300199934038477
+    List:
+    - name: Boss_Switch
+      guid: ae270ec9b7a25c4cbdef7779df82942f
+      id: 3685768425
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss_Switch
+        ObjectType: 11
+      Path: Default Work Unit\Boss_Switch
+      values:
+      - name: Intro
+        guid: f4aba357f0f2454382bfcd732aaddbe6
+        id: 1125500713
+        PathAndIcons:
+        - ElementName: Intro
+          ObjectType: 10
+      - name: Loop
+        guid: 8c7115585b6e5d46ba4d210aee4f030c
+        id: 691006007
+        PathAndIcons:
+        - ElementName: Loop
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Stage_Switch
+      guid: 0d9ec25cc9c0fd4c952e46822765355b
+      id: 1169062296
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Stage_Switch
+        ObjectType: 11
+      Path: Default Work Unit\Stage_Switch
+      values:
+      - name: Boss_Whale_fast
+        guid: c8b7678cf557ac4ebb602e275a668181
+        id: 562541369
+        PathAndIcons:
+        - ElementName: Boss_Whale_fast
+          ObjectType: 10
+      - name: Boss_Whale_normal
+        guid: d76fe3c13bf5724c9dce3ccf42d35588
+        id: 2037510586
+        PathAndIcons:
+        - ElementName: Boss_Whale_normal
+          ObjectType: 10
+      - name: NPC_1
+        guid: 7708bd656696ca459f382f1dc11528ff
+        id: 540657154
+        PathAndIcons:
+        - ElementName: NPC_1
+          ObjectType: 10
+      - name: NPC_2
+        guid: 23d48e13e5b53a4e92649e6ed7312c9b
+        id: 540657153
+        PathAndIcons:
+        - ElementName: NPC_2
+          ObjectType: 10
+      - name: Null
+        guid: 702c039cb716a84d967288336ad05c0c
+        id: 784127654
+        PathAndIcons:
+        - ElementName: Null
+          ObjectType: 10
+      - name: Stage00_Title
+        guid: afa499fe7aac9543aaf3d82e2141c34e
+        id: 4274144662
+        PathAndIcons:
+        - ElementName: Stage00_Title
+          ObjectType: 10
+      - name: Stage01_Background
+        guid: 7bcd80835196ab4aadb019fc4c110f08
+        id: 2692544455
+        PathAndIcons:
+        - ElementName: Stage01_Background
+          ObjectType: 10
+      - name: Stage02_Background
+        guid: 694bd13220d3c5459ee3555b29b52fda
+        id: 3095719462
+        PathAndIcons:
+        - ElementName: Stage02_Background
+          ObjectType: 10
+      - name: Stage03_Background
+        guid: 4552f10b87a1c54eaedc1a288cd9f1e8
+        id: 3645904781
+        PathAndIcons:
+        - ElementName: Stage03_Background
+          ObjectType: 10
+      - name: Stage04_Background_Intro
+        guid: 44d2502c7a6fdd40826072868d13a354
+        id: 2935678127
+        PathAndIcons:
+        - ElementName: Stage04_Background_Intro
+          ObjectType: 10
+      - name: Stage04_Background_Loop
+        guid: bf3aa334753c3444a64a7e9b3f1ad73a
+        id: 4090698501
+        PathAndIcons:
+        - ElementName: Stage04_Background_Loop
+          ObjectType: 10
+      - name: Stage05_Background
+        guid: 87e39e693b7c854db8299ed51a450f11
+        id: 4286984947
+        PathAndIcons:
+        - ElementName: Stage05_Background
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Stage03_Switch
+      guid: 393923725c89bb4f8403605a4ab8b0b6
+      id: 817468409
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Stage03_Switch
+        ObjectType: 11
+      Path: Default Work Unit\Stage03_Switch
+      values:
+      - name: Intro
+        guid: 8adbf97e95d688449c043832aef920f7
+        id: 1125500713
+        PathAndIcons:
+        - ElementName: Intro
+          ObjectType: 10
+      - name: Loop
+        guid: c8f421dfd4f59f4fa7867d42e414d1ac
+        id: 691006007
+        PathAndIcons:
+        - ElementName: Loop
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: StandUp_Enemy
+      guid: 07528a04ce55bf4fa61209ebd11e0b1c
+      id: 17928733
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: StandUp_Enemy
+        ObjectType: 11
+      Path: Default Work Unit\StandUp_Enemy
+      values:
+      - name: Hit
+        guid: 6c67f89afd4136469ef998670cfa9927
+        id: 1116398592
+        PathAndIcons:
+        - ElementName: Hit
+          ObjectType: 10
+      - name: Sleep
+        guid: 066abd0a94bdf04aad15fdea0465bbb0
+        id: 3671647190
+        PathAndIcons:
+        - ElementName: Sleep
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+    - name: Step_Material
+      guid: 145a4623c0960740adea27912d5cca2f
+      id: 2520580457
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Step_Material
+        ObjectType: 11
+      Path: Default Work Unit\Step_Material
+      values:
+      - name: Dirt
+        guid: 72d151369a0c7c488676a46042bf2ffa
+        id: 2195636714
+        PathAndIcons:
+        - ElementName: Dirt
+          ObjectType: 10
+      - name: Grass
+        guid: 7bd81dbe5aef514d86f1ef70df91afa8
+        id: 4248645337
+        PathAndIcons:
+        - ElementName: Grass
+          ObjectType: 10
+      - name: Rock
+        guid: 44108ed1b9a12849a63a1bb9cf4b75d8
+        id: 2144363834
+        PathAndIcons:
+        - ElementName: Rock
+          ObjectType: 10
+      - name: Wood
+        guid: 03b716f34407244882ffd3b57eac98c3
+        id: 2058049674
+        PathAndIcons:
+        - ElementName: Wood
+          ObjectType: 10
+      ValueGuids: []
+      ValueIcons: []
+      valuesInternal: []
+  TriggerWwu:
+  - PhysicalPath: Triggers\Default Work Unit.wwu
+    ParentPhysicalPath: 
+    guid: 44fbae4a708b2149afb9e161bf040242
+    GuidInternal: 
+    m_lastTime: -8586309159969819734
+    List:
+    - name: Boss_Trigger_KangWhale
+      guid: c7352327acc5f942a6f0930a082f3820
+      id: 4154018262
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Boss_Trigger_KangWhale
+        ObjectType: 14
+      Path: Default Work Unit\Boss_Trigger_KangWhale
+    - name: Stage_NPC_Trigger
+      guid: acd0c811c3e19345a58f8b80258d9c22
+      id: 4221945736
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Stage_NPC_Trigger
+        ObjectType: 14
+      Path: Default Work Unit\Stage_NPC_Trigger
+    - name: Stage03_Boss_Start
+      guid: eed74dd43f96cc4ea3dee808c56e3b7e
+      id: 256231255
+      PathAndIcons:
+      - ElementName: Default Work Unit
+        ObjectType: 12
+      - ElementName: Stage03_Boss_Start
+        ObjectType: 14
+      Path: Default Work Unit\Stage03_Boss_Start
+  ExpandedItems:
+  - /Cloudia0512_WwiseProject
+  autoPopulateEnabled: 1
+  CurrentPluginConfig: 

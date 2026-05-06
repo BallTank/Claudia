@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f684be8cec47cd44591b8aa2accfcc65, type: 3}
+  m_Name: 8C67B7C8-57F5-4EAC-BB60-2E275A668181
+  m_EditorClassIdentifier: 
+  objectName: Boss_Whale_fast
+  id: 562541369
+  guid: 8C67B7C8-57F5-4EAC-BB60-2E275A668181
+  WwiseSwitchGroupReference: {fileID: 11400000, guid: fa77e7767e0872c4fac41bc93752181c,
+    type: 2}

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb32a791dd46413439dae284b1c2561e, type: 3}
+  m_Name: 5CC29E0D-C0C9-4CFD-952E-46822765355B
+  m_EditorClassIdentifier: 
+  objectName: Stage_Switch
+  id: 1169062296
+  guid: 5CC29E0D-C0C9-4CFD-952E-46822765355B

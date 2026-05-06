@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecd08b13618e9994b9e95aa94e73cf95, type: 3}
+  m_Name: F2A5D64C-EE9E-4E14-B5B8-3AB75F1A4247
+  m_EditorClassIdentifier: 
+  objectName: Other_SoundBank
+  id: 4038924147
+  guid: F2A5D64C-EE9E-4E14-B5B8-3AB75F1A4247

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b04078be2d466354b9cf5020a47d52c1, type: 3}
+  m_Name: 64B4CF51-4124-4014-A3B9-FA266554436A
+  m_EditorClassIdentifier: 
+  objectName: Dirt
+  id: 2195636714
+  guid: 64B4CF51-4124-4014-A3B9-FA266554436A
+  WwiseStateGroupReference: {fileID: 11400000, guid: ff099e78569815d4492b7abba60615a6,
+    type: 2}

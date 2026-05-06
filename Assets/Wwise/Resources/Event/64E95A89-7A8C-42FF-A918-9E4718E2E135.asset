@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5e1466279e3ad184b9a48acdf7e1975c, type: 3}
+  m_Name: 64E95A89-7A8C-42FF-A918-9E4718E2E135
+  m_EditorClassIdentifier: 
+  objectName: Damaged_Event
+  id: 1955687835
+  guid: 64E95A89-7A8C-42FF-A918-9E4718E2E135

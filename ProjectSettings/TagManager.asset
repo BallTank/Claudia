@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Lightning
+  - Movable
+  - Ground
+  - Rain
+  - Creature
+  - DeadZone
+  - JudyMovable
+  - CloudMovable
+  - MoveGround
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Platform
+  - Player
+  - Cloud
+  - CloudSkill
+  - Movable
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background_far
+    uniqueID: 1318717113
+    locked: 0
+  - name: Background_waterfall
+    uniqueID: 825883029
+    locked: 0
+  - name: Background
+    uniqueID: 3230985159
+    locked: 0
+  - name: Platform
+    uniqueID: 3299165777
+    locked: 0
+  - name: tree
+    uniqueID: 3478850367
+    locked: 0
+  - name: Player
+    uniqueID: 1076732501
+    locked: 0
+  - name: CharFront
+    uniqueID: 2927892007
+    locked: 0
+  - name: Cloud
+    uniqueID: 2132528337
+    locked: 0
+  - name: Background_near
+    uniqueID: 210158701
+    locked: 0
+  - name: ui
+    uniqueID: 23059495
+    locked: 0
