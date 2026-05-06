@@ -2,6 +2,10 @@
 
 Claudia용 Unity 프로젝트입니다.
 
+## 빌드와 리소스 다운로드 링크
+
+https://drive.google.com/drive/folders/19nlUeJ5SY-VEfk1NLjXSKtKvQow8Rkqy?usp=sharing
+
 ## Unity 버전
 
 - Unity 2018.4.0f1
